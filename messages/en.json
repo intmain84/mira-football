@@ -1,0 +1,419 @@
+{
+  "Metadata": {
+    "title": "Mira Football Tournament Kyrgyzstan",
+    "description": "International tournament for real estate agencies and realtors organised by Mira Developments."
+  },
+  "Hero": {
+    "word1": "Mira",
+    "word2": "Football",
+    "word3": "Tournament",
+    "word4": "Kyrgyzstan",
+    "eventDate": "December 7–8",
+    "eventVenue": "UTB Muras United Indoor Arena",
+    "eventCity": "Bishkek, Kyrgyzstan",
+    "cta": "Take part"
+  },
+  "About": {
+    "heading": "INTERNATIONAL TOURNAMENT FOR REAL ESTATE PROFESSIONALS",
+    "description": "Qualifying tournaments will take place in ten countries. The winning teams will meet in Dubai for the international final.",
+    "cta": "Take part"
+  },
+  "Navbar": {
+    "open": "Open menu",
+    "close": "Close menu",
+    "takePart": "Take part",
+    "about": "About",
+    "prize": "Prize",
+    "format": "Format",
+    "mira": "About Mira",
+    "faq": "FAQ"
+  },
+  "Footer": {
+    "contactHeading": "STILL HAVE QUESTIONS?",
+    "contactName": "Rina",
+    "contactTitle": "International Sports Events Manager",
+    "emailLabel": "Email",
+    "email": "rina@mrcreative.ae",
+    "whatsappLabel": "WhatsApp",
+    "whatsapp": "+000 000 000 000",
+    "ctaHeading": "Join the first MIRA Football Tournament in Kyrgyzstan",
+    "ctaDescription": "Your road to Dubai starts here. Leave your details and our team will guide you through registration.",
+    "cta": "Take part",
+    "copyright": "Copyright © 2026 Mira Developments",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contacts": "Contacts",
+    "organizedBy": "Organized by",
+    "organizer": "Mira Developments"
+  },
+  "DatesLocation": {
+    "heading": "Dates & Location",
+    "venueLabel": "Venue",
+    "venueName": "UTB Muras United Indoor Arena",
+    "cityLabel": "City",
+    "city": "Bishkek, Kyrgyzstan",
+    "day1Label": "Day 1",
+    "day1Date": "December 7",
+    "day1Time": "12:00 – 16:00",
+    "day1stage": "GROUP STAGE",
+    "day2Label": "Day 2",
+    "day2Date": "December 8",
+    "day2Time": "12:00 – 16:00",
+    "day2stage": "PLAYOFFS / FINAL",
+    "mapTitle": "UTB Muras United Indoor Arena location"
+  },
+  "RoadToFinal": {
+    "heading": "Road to the Grand Final",
+    "intro": "The first Worldwide Grand Final will bring together around 80 players from national tournaments across several countries. Beyond the pitch, agency teams, realtors and Mira Developments representatives will meet outside the usual business setting.",
+    "cta": "Take part",
+    "mapAlt": "Route of qualifying countries to the Dubai final",
+    "items": [
+      {
+        "title": "Apply",
+        "description": "individually or with your agency team"
+      },
+      {
+        "title": "National tournament",
+        "description": "up to 16 teams from Kyrgyzstan compete in groups and playoffs"
+      },
+      {
+        "title": "Tournaments worldwide",
+        "description": "tournaments take place in other countries"
+      },
+      {
+        "title": "10 winners fly to Dubai",
+        "description": "flights and a five-star stay covered"
+      },
+      {
+        "title": "Worldwide Grand Final",
+        "description": "compete for the title in Dubai and discover the UAE"
+      }
+    ]
+  },
+  "TournamentFormat": {
+    "heading": "Tournament format",
+    "cards": [
+      {
+        "prefix": "",
+        "value": "5+3",
+        "caption": "players on the pitch + substitutes"
+      },
+      {
+        "prefix": "",
+        "value": "2",
+        "caption": "days of football and new connections"
+      },
+      {
+        "prefix": "Up to",
+        "value": "16",
+        "caption": "agency teams from Kyrgyzstan"
+      },
+      {
+        "prefix": "",
+        "value": "1",
+        "caption": "team from each country will compete in Dubai"
+      }
+    ],
+    "agenciesHeading": "For real estate agencies & realtors teams",
+    "agenciesDescription": "Register with your agency team or individually – we’ll help you find a team and meet other realtors beyond the office.",
+    "miraHeading": "Organised <highlight>by Mira Developments</highlight>",
+    "miraDescription": "A UAE-based developer with projects across Europe and the Middle East.",
+    "miraLink": "About Mira Developments"
+  },
+  "JoinCta": {
+    "heading": "Join the Bishkek qualifying tournament, part of an international competition",
+    "description": "If you already have a team, submit just one form with the contact details of your team representative. Individual brokers can apply separately",
+    "cta": "Take part",
+    "disclaimerBefore": "By clicking \"Submit application\", I agree to the ",
+    "privacyPolicy": "Privacy Policy",
+    "disclaimerAnd": " and ",
+    "termsOfUse": "Terms of Use",
+    "imageAlt": "Football player celebrating a goal"
+  },
+  "Winners": {
+    "heading": "The winner goes to Dubai",
+    "intro": "The winner of the 16-team Bishkek qualifier will represent Kyrgyzstan at the Mira Football Tournament final in Dubai",
+    "cta": "Take part",
+    "stats": [
+      { "prefix": "", "value": "8", "caption": "per team" },
+      { "value": "6+", "caption": "countries" },
+      { "value": "~80", "caption": "players" },
+      { "value": "1", "caption": "match day" }
+    ],
+    "cards": [
+      {
+        "title": "4 days / 3 nights",
+        "caption": "Five-star hotel covered"
+      },
+      {
+        "title": "International final",
+        "caption": "Decisive matches against winners from other countries"
+      },
+      {
+        "title": "DISCOVER DUBAI",
+        "caption": "Tour the city’s landmarks and get an inside look at the UAE property market"
+      },
+      {
+        "title": "PROJECTS BY MIRA DEVELOPMENTS",
+        "caption": "Explore the developer’s portfolio and make new business connections"
+      }
+    ]
+  },
+  "AgencyPartners": {
+    "heading": "GROW YOUR BUSINESS WITH <highlight>Mira Developments</highlight>",
+    "cards": [
+      {
+        "tag": "Dubai",
+        "title": "PRIORITY ACCESS TO FUTURE PROJECTS",
+        "description": "Be the first to hear about Mira Developments launches in the country, before they reach the open market."
+      },
+      {
+        "tag": "Access",
+        "title": "GLOBAL BRANDS NAMES RECOGNISED AROUND THE WORLD",
+        "description": "Offer your clients properties created in partnership with some of the world’s best-known fashion and design brands."
+      },
+      {
+        "tag": "Direct",
+        "title": "FOR AGENTS UP TO 6% COMMISSION",
+        "description": "Earn up to 6% commission and secure preferential terms for your clients."
+      },
+      {
+        "tag": "Visibility",
+        "title": "NEW CONNECTIONS LET’S START WITH FOOTBALL",
+        "description": "Two days on the pitch are a great way to meet our team and see how we can work together."
+      }
+    ]
+  },
+  "Results": {
+    "heading": "Results",
+    "places": {
+      "gold": "1st place",
+      "silver": "2nd place",
+      "bronze": "3rd place"
+    },
+    "countries": {
+      "uz": {
+        "label": "Uzbekistan",
+        "gold": { "name": "Alpha Realty ", "scores": "16 scores" },
+        "silver": { "name": "Shakhin Invest Group ", "scores": "12 scores" },
+        "bronze": { "name": "Mira Team", "scores": "8 scores" }
+      },
+      "az": {
+        "label": "Azerbaijan",
+        "gold": { "name": "City Home", "scores": "16 scores" },
+        "silver": { "name": "SB Properties", "scores": "12 scores" },
+        "bronze": { "name": "Universal Club", "scores": "8 scores" }
+      },
+      "kz": {
+        "label": "Kazakhstan",
+        "gold": { "name": "Nomad", "scores": "16 scores" },
+        "silver": { "name": "Ренессанс", "scores": "12 scores" },
+        "bronze": { "name": "Comfort", "scores": "8 scores" }
+      }
+    }
+  },
+  "CountryGallery": {
+    "heading": "How other countries play",
+    "prev": "Previous",
+    "next": "Next",
+    "imageAlt": "{country} match photo {index}",
+    "countries": {
+      "ae": "UAE",
+      "uz": "Uzbekistan",
+      "az": "Azerbaijan",
+      "kz": "Kazakhstan",
+      "ky": "Kyrgyzstan"
+    }
+  },
+  "MiraProjects": {
+    "heading": "BRANDED RESIDENCES",
+    "description": "Mira Developments creates fully furnished residences across the Middle East and Europe in partnership with leading global brands, including Bentley Home, ETRO Home, ELIE SAAB, Jacob & Co., Trussardi and John Richmond.",
+    "cta": "Visit Website",
+    "prev": "Previous",
+    "next": "Next",
+    "projects": {
+      "mira-villas-bentley": {
+        "title": "Mira Villas Designed by Bentley Home",
+        "subtitle": "District 11, Meydan, Dubai, UAE",
+        "description": "Thirty-six fully furnished lagoon-side villas in Dubai, each with a private pool and gym, just 15 minutes from the city centre.",
+        "link": "https://mira.ae/projects/mira-villas-designed-by-bentley-home"
+      },
+      "trussardi-phase-1": {
+        "title": "Trussardi Residences, Phase I",
+        "subtitle": "Discovery Gardens, Al Furjan, Dubai, UAE",
+        "description": "The world's first residential project by Trussardi Casa offers 140 fully furnished apartments with private pools on the balconies.",
+        "link": "https://mira.ae/projects/trussardi-residences"
+      },
+      "trussardi-phase-2": {
+        "title": "Trussardi Residences, Phase II",
+        "subtitle": "Discovery Gardens, Al Furjan, Dubai, UAE",
+        "description": "Twin residential towers in Dubai with 336 apartments, Dubai's longest swimming pool, running tracks and separate Technogym gyms.",
+        "link": "https://mira.ae/projects/trussardi-residences-phase-2"
+      },
+      "post-hotel-elie-saab": {
+        "title": "Post Hotel & Residences by Elie Saab",
+        "subtitle": "Andermatt, Switzerland",
+        "description": "Sixteen fully furnished residences by ELIE SAAB inside a restored historic chalet dating to 1788 in Andermatt, Switzerland.",
+        "link": "https://mira.ae/projects/post-hotel-and-residences-by-elie-saab"
+      },
+      "richmond-district": {
+        "title": "Richmond District",
+        "subtitle": "Discovery Gardens, Al Furjan, Dubai, UAE",
+        "description": "Five residential towers and one office building in Al Furjan, connected by a shared podium with retail, wellness and leisure.",
+        "link": "https://mira.ae/projects/richmond-district"
+      },
+      "gianfranco-ferre": {
+        "title": "Gianfranco Ferré Residences",
+        "subtitle": "Al Marjan Island, Ras Al Khaimah, UAE",
+        "description": "Fully furnished seaside residences on Al Marjan Island with hotel-level services, resort amenities and Arabian Gulf views.",
+        "link": "https://mira.ae/projects/gianfranco-ferre-residences"
+      },
+      "abu-dhabi-mira-hills": {
+        "title": "Abu Dhabi Mira Hills",
+        "subtitle": "Abu Dhabi, UAE",
+        "description": "A large-scale community between Abu Dhabi and Dubai with homes, private beaches, seawater lagoons, golf and a 465,000 m² park.",
+        "link": "https://mira.ae/communities/mira-hills"
+      },
+      "mira-coral-bay": {
+        "title": "Mira Coral Bay",
+        "subtitle": "Ras Al Khaimah, UAE",
+        "description": "A 220,000 m² waterfront community in Ras Al Khaimah with branded homes, hotels, beaches, beach clubs and a yacht club.",
+        "link": "https://mira.ae/projects/richmond-residences-mira-coral-bay"
+      },
+      "mira-verde": {
+        "title": "Mira Verde",
+        "subtitle": "Tbilisi, Georgia",
+        "description": "Georgia's first multi-branded community, ten minutes from central Tbilisi, with homes, golf, education, wellness and retail.",
+        "link": "https://mira.ae/communities/mira-verde"
+      },
+      "trussardi-mira-verde": {
+        "title": "Trussardi Residences, Mira Verde",
+        "subtitle": "Tbilisi, Georgia",
+        "description": "Fully furnished studios, apartments, duplexes and penthouses by Trussardi Casa, with panoramic city views and hotel-level services.",
+        "link": "https://mira.ae/projects/trussardi-residences-tbilisi-georgia"
+      },
+      "tashkent-golf-estate": {
+        "title": "Tashkent Golf Estate",
+        "subtitle": "Tashkent, Uzbekistan",
+        "description": "Uzbekistan's first multi-branded community with villas, apartments, an 18-hole golf course, schools, a hotel and sports facilities.",
+        "link": "#"
+      },
+      "mira-ocean-estates": {
+        "title": "Mira Ocean Estates",
+        "subtitle": "Hawana Salalah, Oman",
+        "description": "A beachfront community with branded homes, a five-star hotel, medical clinic, beach club, parks and walking trails.",
+        "link": "https://mira.ae/communities/mira-ocean-estates"
+      }
+    }
+  },
+  "Faq": {
+    "heading": "Questions?",
+    "items": [
+      {
+        "question": "Who can take part?",
+        "answer": "Real estate agencies and realtors from Kyrgyzstan can register."
+      },
+      {
+        "question": "When and where will the tournament take place?",
+        "answer": "December 7–8, from 12:00 to 16:00, at UTB Muras United Indoor Arena in Bishkek."
+      },
+      {
+        "question": "How many teams will compete?",
+        "answer": "Up to 16 agency teams from Kyrgyzstan will take part."
+      },
+      {
+        "question": "How does the tournament work?",
+        "answer": "Each team can include up to eight players, with five on the pitch at a time. Group matches are followed by playoffs."
+      },
+      {
+        "question": "What does the winning team receive?",
+        "answer": "The winners will represent Kyrgyzstan at the Worldwide Grand Final in Dubai."
+      },
+      {
+        "question": "Who pays for the trip to Dubai?",
+        "answer": "Mira Developments covers flights and five-star hotel accommodation for the winning team."
+      },
+      {
+        "question": "What happens at the Dubai final?",
+        "answer": "The team will play against winners from other countries, visit Mira Developments projects and discover Dubai's real estate market."
+      },
+      {
+        "question": "How can we register?",
+        "answer": "Complete the application form and the event team will contact you with the next steps."
+      },
+      {
+        "question": "Can we join as a tournament partner?",
+        "answer": "Yes. Complete the form and mention your interest in becoming a partner when the event team contacts you."
+      }
+    ]
+  },
+  "TakePartForm": {
+    "stepBadge": "Apply in 3 Steps",
+    "close": "Close",
+    "step1": {
+      "heading": "Ready to join the tournament?",
+      "subheading": "Start here.",
+      "fullNameLabel": "Full Name",
+      "agencyLabel": "Your Agency / Company name",
+      "roleLabel": "Your Role in Real Estate",
+      "roleOptions": [
+        { "value": "agent", "label": "Agent" },
+        { "value": "realtor", "label": "Realtor" },
+        { "value": "manager", "label": "Manager / Owner" },
+        { "value": "other", "label": "Other" }
+      ]
+    },
+    "step2": {
+      "heading": "How Are You Applying?",
+      "description": "Select your application type. Team applications should be submitted once by one team representative.",
+      "options": [
+        {
+          "value": "team",
+          "title": "As a complete team",
+          "subtitle": "full squad, ready to play"
+        },
+        {
+          "value": "team-recruiting",
+          "title": "As a team looking for more players",
+          "subtitle": "partial squad, still need teammates"
+        },
+        {
+          "value": "individual",
+          "title": "Individually",
+          "subtitle": "I would like to join a team"
+        }
+      ]
+    },
+    "step3Team": {
+      "heading": "Team Details",
+      "description": "If you are applying as a team, please submit only one form using the contact details of one team representative.",
+      "teamNameLabel": "Team Name",
+      "teamSizeLabel": "Current Number of Team Players",
+      "teamSizeOptions": ["2", "3", "4", "5", "6", "7", "8"],
+      "whatsappLabel": "WhatsApp Number",
+      "emailLabel": "Email"
+    },
+    "step3Contact": {
+      "heading": "Contact Details",
+      "description": "Leave your contact details, and our manager will contact you shortly.",
+      "whatsappLabel": "WhatsApp Number",
+      "emailLabel": "Email"
+    },
+    "nextButton": "Next",
+    "sendButton": "Send",
+    "phoneSearchPlaceholder": "Search country",
+    "errors": {
+      "required": "This field is required",
+      "invalidEmail": "Enter a valid email address"
+    },
+    "success": {
+      "heading": "Success!\ncheck your email",
+      "body": "We've sent everything you need.\nSee you at Mira Football Tournament!"
+    },
+    "error": {
+      "heading": "An error occurred",
+      "body": "Something went wrong. Please try again later.",
+      "retry": "Try Again"
+    }
+  }
+}

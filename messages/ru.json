@@ -1,0 +1,419 @@
+{
+  "Metadata": {
+    "title": "Mira Football Tournament Кыргызстан",
+    "description": "Международный турнир для агентств недвижимости и риелторов от Mira Developments."
+  },
+  "Hero": {
+    "word1": "Mira",
+    "word2": "Football",
+    "word3": "Tournament",
+    "word4": "Кыргызстан",
+    "eventDate": "7–8 декабря",
+    "eventVenue": "Манеж УТБ Мурас Юнайтед",
+    "eventCity": "Бишкек, Кыргызстан",
+    "cta": "Принять участие"
+  },
+  "About": {
+    "heading": "Международный футбольный турнир Mira Developments для профессионалов рынка недвижимости",
+    "description": "Отборочные этапы пройдут в 6+ странах. Команды-победители встретятся в международном финале в Дубае.",
+    "cta": "Принять участие"
+  },
+  "Navbar": {
+    "open": "Открыть меню",
+    "close": "Закрыть меню",
+    "takePart": "Принять участие",
+    "about": "О турнире",
+    "prize": "Приз",
+    "format": "Формат",
+    "mira": "О Mira",
+    "faq": "FAQ"
+  },
+  "Footer": {
+    "contactHeading": "ОСТАЛИСЬ ВОПРОСЫ?",
+    "contactName": "Рина",
+    "contactTitle": "Менеджер международных спортивных мероприятий",
+    "emailLabel": "Электронная почта",
+    "email": "rina@mrcreative.ae",
+    "whatsappLabel": "WhatsApp",
+    "whatsapp": "+000 000 000 000",
+    "ctaHeading": "Бишкекский этап международного турнира Mira Developments уже скоро",
+    "ctaDescription": "Путь в Дубай начинается здесь. Оставьте контактные данные – наша команда свяжется с вами и расскажет, что делать дальше.",
+    "cta": "Принять участие",
+    "copyright": "Copyright © 2026 Mira Developments",
+    "privacy": "Конфиденциальность",
+    "terms": "Условия",
+    "contacts": "Контакты",
+    "organizedBy": "Организатор —",
+    "organizer": "Mira Developments"
+  },
+  "DatesLocation": {
+    "heading": "Даты и место",
+    "venueLabel": "Место проведения",
+    "venueName": "Манеж УТБ Мурас Юнайтед",
+    "cityLabel": "Город",
+    "city": "Бишкек, Кыргызстан",
+    "day1Label": "День 1",
+    "day1Date": "7 декабря",
+    "day1Time": "12:00 – 16:00",
+    "day1stage": "Групповой этап",
+    "day2Label": "День 2",
+    "day2Date": "8 декабря",
+    "day2Time": "12:00 – 16:00",
+    "day2stage": "Плей-офф / Финал",
+    "mapTitle": "Расположение манежа УТБ Мурас Юнайтед"
+  },
+  "RoadToFinal": {
+    "heading": "Путь\nв финал",
+    "intro": "Первый международный финал Mira Football Tournament соберёт в Дубае около 80 игроков из Узбекистана, Азербайджана, Армении, Казахстана, Кыргызстана и других стран. Помимо матчей, участников ждёт нетворкинг с коллегами и командой Mira Developments.",
+    "cta": "Принять участие",
+    "mapAlt": "Маршрут стран-участниц к финалу в Дубае",
+    "items": [
+      {
+        "title": "Подайте заявку",
+        "description": "командой от агентства или индивидуально"
+      },
+      {
+        "title": "Этап в Кыргызстане",
+        "description": "16 команд сыграют в группах и в плей-офф"
+      },
+      {
+        "title": "Турниры в 6+ странах",
+        "description": "В каждой стране определится свой победитель"
+      },
+      {
+        "title": "Победители летят в Дубай",
+        "description": "Mira Developments обеспечит перелёт и проживание в пятизвёздочном отеле"
+      },
+      {
+        "title": "Международный финал",
+        "description": "Решающие матчи в Дубае и знакомство с ОАЭ"
+      }
+    ]
+  },
+  "TournamentFormat": {
+    "heading": "Формат турнира",
+    "cards": [
+      {
+        "prefix": "",
+        "value": "5+3",
+        "caption": "игроков на поле + запасных"
+      },
+      {
+        "prefix": "",
+        "value": "2",
+        "caption": "дня футбола и полезных знакомств"
+      },
+      {
+        "prefix": "До",
+        "value": "16",
+        "caption": "команд из Кыргызстана"
+      },
+      {
+        "prefix": "",
+        "value": "1",
+        "caption": "команда от каждой страны сыграет в Дубае"
+      }
+    ],
+    "agenciesHeading": "Для агентств и риелторов",
+    "agenciesDescription": "Можно зарегистрировать команду от агентства или подать индивидуальную заявку.",
+    "miraHeading": "Организатор — <highlight>Mira Developments</highlight>",
+    "miraDescription": "Застройщик из ОАЭ с проектами в Европе и на Ближнем Востоке.",
+    "miraLink": "Узнать подробнее"
+  },
+  "JoinCta": {
+    "heading": "Прими участие в бишкекском этапе международного турнира",
+    "description": "Если у вас уже есть команда, отправьте заявку с контактами её представителя. Если команды нет, подайте индивидуальную заявку.",
+    "cta": "Отправить заявку",
+    "disclaimerBefore": "Нажимая «Отправить заявку», вы соглашаетесь с ",
+    "privacyPolicy": "Политикой конфиденциальности",
+    "disclaimerAnd": " и ",
+    "termsOfUse": "Условиями использования",
+    "imageAlt": "Футболист празднует гол"
+  },
+  "Winners": {
+    "heading": "Победители отправятся в Дубай",
+    "intro": "Команда-победитель отборочного этапа в Бишкеке представит Кыргызстан на международном финале в Дубае.",
+    "cta": "Принять участие",
+    "stats": [
+      { "prefix": "", "value": "8", "caption": "игроков в команде" },
+      { "value": "6+", "caption": "стран-участниц" },
+      { "value": "~80", "caption": "игроков" },
+      { "value": "1", "caption": "игровой день" }
+    ],
+    "cards": [
+      {
+        "title": "4 дня / 3 ночи",
+        "caption": "Бесплатное проживание в пятизвёздочном отеле"
+      },
+      {
+        "title": "Международный финал",
+        "caption": "Решающие матчи с победителями из других стран"
+      },
+      {
+        "title": "Знакомство с Дубаем",
+        "caption": "Тур по знаковым местам города и погружение в рынок недвижимости ОАЭ."
+      },
+      {
+        "title": "Проекты Mira Developments",
+        "caption": "Знакомство с портфолио застройщика и новые деловые контакты."
+      }
+    ]
+  },
+  "AgencyPartners": {
+    "heading": "РАЗВИВАЙТЕ БИЗНЕС ВМЕСТЕ С <highlight>Mira Developments</highlight>",
+    "cards": [
+      {
+        "tag": "Доступ",
+        "title": "Приоритетный доступ к будущим проектам",
+        "description": "Первыми узнавайте о запусках Mira Developments в стране ещё до выхода на открытый рынок."
+      },
+      {
+        "tag": "Напрямую",
+        "title": "Прямые отношения с застройщиком",
+        "description": "Работайте с Mira Developments напрямую, без посредников между вами и отделом продаж."
+      },
+      {
+        "tag": "Дубай",
+        "title": "Путь на рынок недвижимости Дубая",
+        "description": "Откройте инвесторам доступ к рынку Дубая через застройщика, которого вы знаете лично."
+      },
+      {
+        "tag": "Видимость",
+        "title": "PR-ценность международного партнёрства",
+        "description": "Ваше агентство будет указано как партнёр во всех материалах о турнире в каждой стране проведения."
+      }
+    ]
+  },
+  "Results": {
+    "heading": "Результаты",
+    "places": {
+      "gold": "1 место",
+      "silver": "2 место",
+      "bronze": "3 место"
+    },
+    "countries": {
+      "uz": {
+        "label": "Узбекистан",
+        "gold": { "name": "Alpha Realty ", "scores": "16 scores" },
+        "silver": { "name": "Shakhin Invest Group ", "scores": "12 scores" },
+        "bronze": { "name": "Mira Team", "scores": "8 scores" }
+      },
+      "az": {
+        "label": "Азербайджан",
+        "gold": { "name": "City Home", "scores": "16 scores" },
+        "silver": { "name": "SB Properties", "scores": "12 scores" },
+        "bronze": { "name": "Universal Club", "scores": "8 scores" }
+      },
+      "kz": {
+        "label": "Казахстан",
+        "gold": { "name": "Nomad", "scores": "16 scores" },
+        "silver": { "name": "Ренессанс", "scores": "12 scores" },
+        "bronze": { "name": "Comfort", "scores": "8 scores" }
+      }
+    }
+  },
+  "CountryGallery": {
+    "heading": "Как играют в других странах",
+    "prev": "Предыдущее",
+    "next": "Следующее",
+    "imageAlt": "Фото матча — {country}, {index}",
+    "countries": {
+      "ae": "ОАЭ",
+      "uz": "Узбекистан",
+      "az": "Азербайджан",
+      "kz": "Казахстан",
+      "ky": "Кыргызстан"
+    }
+  },
+  "MiraProjects": {
+    "heading": "БРЕНДИРОВАННАЯ НЕДВИЖИМОСТЬ",
+    "description": "Mira Developments создаёт готовые к заселению дома вместе с ведущими мировыми брендами в сфере моды и дизайна: Dolce&Gabbana Casa, Bentley Home, Etro Home, ELIE SAAB, Jacob & Co., Trussardi и John Richmond.",
+    "cta": "Перейти на сайт",
+    "prev": "Предыдущее",
+    "next": "Следующее",
+    "projects": {
+      "mira-villas-bentley": {
+        "title": "Mira Villas Designed by Bentley Home",
+        "subtitle": "District 11, Meydan, Дубай, ОАЭ",
+        "description": "36 полностью меблированных вилл с собственной лагуной, бассейнами и тренажёрными залами – всего в 15 минутах от центра Дубая.",
+        "link": "https://mira.ae/projects/mira-villas-designed-by-bentley-home"
+      },
+      "trussardi-phase-1": {
+        "title": "Trussardi Residences, Phase I",
+        "subtitle": "Discovery Gardens, Al Furjan, Дубай, ОАЭ",
+        "description": "Первый в мире жилой проект Trussardi Casa – 140 полностью меблированных апартаментов с частными бассейнами на балконах.",
+        "link": "https://mira.ae/projects/trussardi-residences"
+      },
+      "trussardi-phase-2": {
+        "title": "Trussardi Residences, Phase II",
+        "subtitle": "Discovery Gardens, Al Furjan, Дубай, ОАЭ",
+        "description": "Две жилые башни с 336 апартаментами, самым протяжённым бассейном в Дубае, беговыми дорожками и фитнес-залами Technogym.",
+        "link": "https://mira.ae/projects/trussardi-residences-phase-2"
+      },
+      "post-hotel-elie-saab": {
+        "title": "Post Hotel & Residences by Elie Saab",
+        "subtitle": "Андерматт, Швейцария",
+        "description": "16 полностью меблированных резиденций ELIE SAAB в отреставрированном историческом шале 1788 года в швейцарском Андерматте.",
+        "link": "https://mira.ae/projects/post-hotel-and-residences-by-elie-saab"
+      },
+      "richmond-district": {
+        "title": "Richmond District",
+        "subtitle": "Discovery Gardens, Al Furjan, Дубай, ОАЭ",
+        "description": "Пять жилых башен и офисное здание, объединённые общим подиумом с магазинами, кафе, wellness-зонами и пространствами для отдыха.",
+        "link": "https://mira.ae/projects/richmond-district"
+      },
+      "gianfranco-ferre": {
+        "title": "Gianfranco Ferré Residences",
+        "subtitle": "Al Marjan Island, Рас-эль-Хайма, ОАЭ",
+        "description": "Полностью меблированные резиденции у моря с курортной инфраструктурой и панорамными видами на Персидский залив.",
+        "link": "https://mira.ae/projects/gianfranco-ferre-residences"
+      },
+      "abu-dhabi-mira-hills": {
+        "title": "Abu Dhabi Mira Hills",
+        "subtitle": "Абу-Даби, ОАЭ",
+        "description": "Масштабный мастер-план с частными пляжами, морскими лагунами, гольф-полем и парком площадью 465 000 м².",
+        "link": "https://mira.ae/communities/mira-hills"
+      },
+      "mira-coral-bay": {
+        "title": "Mira Coral Bay",
+        "subtitle": "Рас-эль-Хайма, ОАЭ",
+        "description": "Прибрежный мастер-план площадью 220 000 м² с брендированными резиденциями, отелями, пляжными клубами и яхт-клубом.",
+        "link": "https://mira.ae/projects/richmond-residences-mira-coral-bay"
+      },
+      "mira-verde": {
+        "title": "Mira Verde",
+        "subtitle": "Тбилиси, Грузия",
+        "description": "Первое в Грузии мультибрендовое комьюнити - всего в десяти минутах от исторического центра Тбилиси.",
+        "link": "https://mira.ae/communities/mira-verde"
+      },
+      "trussardi-mira-verde": {
+        "title": "Trussardi Residences, Mira Verde",
+        "subtitle": "Тбилиси, Грузия",
+        "description": "Первая фаза Mira Verde – полностью меблированные резиденции с видами на Тбилиси, интерьерами Trussardi Casa и сервисом отельного уровня.",
+        "link": "https://mira.ae/projects/trussardi-residences-tbilisi-georgia"
+      },
+      "tashkent-golf-estate": {
+        "title": "Tashkent Golf Estate",
+        "subtitle": "Ташкент, Узбекистан",
+        "description": "Первый в Узбекистане мультибрендовый мастер-план с гольф-полем, образовательными учреждениями, отелем и спортивной инфраструктурой.",
+        "link": "#"
+      },
+      "mira-ocean-estates": {
+        "title": "Mira Ocean Estates",
+        "subtitle": "Салала, Оман",
+        "description": "Мастер-план на побережье Аравийского моря - c пятизвёздочным отелем, wellness-центром, пляжным клубом и курортной инфраструктурой.",
+        "link": "https://mira.ae/communities/mira-ocean-estates"
+      }
+    }
+  },
+  "Faq": {
+    "heading": "Частые вопросы",
+    "items": [
+      {
+        "question": "Кто может участвовать?",
+        "answer": "Турнир открыт для агентств недвижимости и риелторов из Кыргызстана. Можно зарегистрировать готовую команду, подать заявку неполным составом или индивидуально – мы поможем присоединиться к команде."
+      },
+      {
+        "question": "Когда и где пройдёт турнир?",
+        "answer": "7–8 декабря с 12:00 до 16:00. Встречаемся в манеже УТБ Мурас Юнайтед в Бишкеке."
+      },
+      {
+        "question": "Сколько команд примет участие?",
+        "answer": "На поле встретятся до 16 команд от агентств недвижимости из Кыргызстана."
+      },
+      {
+        "question": "Как пройдёт турнир?",
+        "answer": "В первый день команды сыграют в группах, а во второй пройдут плей-офф и финал. В каждой команде может быть до восьми игроков: пятеро одновременно выходят на поле, остальные могут выйти на замену."
+      },
+      {
+        "question": "Что получат победители?",
+        "answer": "Победившая команда отправится в Дубай и представит Кыргызстан в международном финале."
+      },
+      {
+        "question": "Каковы условия поездки в Дубай?",
+        "answer": "Перелёт и проживание в пятизвёздочном отеле – за счёт Mira Developments."
+      },
+      {
+        "question": "Что ждёт команду в Дубае?",
+        "answer": "В Дубае команда сыграет с победителями из других стран, посетит проекты Mira Developments и познакомится с местным рынком недвижимости."
+      },
+      {
+        "question": "Как зарегистрироваться?",
+        "answer": "Оставьте свои данные в форме, а мы свяжемся с вами! Если команда уже собрана, достаточно одной заявки."
+      },
+      {
+        "question": "Можно ли стать партнёром турнира?",
+        "answer": "Конечно! Оставьте свои контакты, и мы свяжемся с вами, чтобы обсудить сотрудничество."
+      }
+    ]
+  },
+  "TakePartForm": {
+    "stepBadge": "Регистрация в 3 шага",
+    "close": "Закрыть",
+    "step1": {
+      "heading": "ГОТОВЫ ПРИНЯТЬ УЧАСТИЕ?",
+      "subheading": "Расскажите немного о себе.",
+      "fullNameLabel": "Имя и фамилия",
+      "agencyLabel": "Агентство / компания",
+      "roleLabel": "Ваша роль в сфере недвижимости",
+      "roleOptions": [
+        { "value": "agent", "label": "Риелтор / агент" },
+        { "value": "realtor", "label": "Брокер" },
+        { "value": "manager", "label": "Руководитель / владелец" },
+        { "value": "other", "label": "Другое" }
+      ]
+    },
+    "step2": {
+      "heading": "КАК ВЫ ХОТИТЕ УЧАСТВОВАТЬ?",
+      "description": "Для всей команды достаточно одной формы – выберите, кто её заполнит.",
+      "options": [
+        {
+          "value": "team",
+          "title": "Готовой командой",
+          "subtitle": "состав собран, готовы играть"
+        },
+        {
+          "value": "team-recruiting",
+          "title": "Неполным составом",
+          "subtitle": "ищем игроков"
+        },
+        {
+          "value": "individual",
+          "title": "Индивидуально",
+          "subtitle": "хочу присоединиться к команде"
+        }
+      ]
+    },
+    "step3Team": {
+      "heading": "Данные команды",
+      "description": "Укажите название, количество игроков и контакты представителя.",
+      "teamNameLabel": "Название команды",
+      "teamSizeLabel": "Сколько игроков сейчас в команде?",
+      "teamSizeOptions": ["2", "3", "4", "5", "6", "7", "8"],
+      "whatsappLabel": "Номер WhatsApp",
+      "emailLabel": "Электронная почта"
+    },
+    "step3Contact": {
+      "heading": "Контактные данные",
+      "description": "Оставьте контакты, и мы скоро с вами свяжемся.",
+      "whatsappLabel": "Номер WhatsApp",
+      "emailLabel": "Электронная почта"
+    },
+    "nextButton": "Далее",
+    "sendButton": "Отправить",
+    "phoneSearchPlaceholder": "Поиск страны",
+    "errors": {
+      "required": "Обязательное поле",
+      "invalidEmail": "Введите корректный email"
+    },
+    "success": {
+      "heading": "Готово!\nПроверьте почту",
+      "body": "Мы отправили всю необходимую информацию. Увидимся на турнире!"
+    },
+    "error": {
+      "heading": "НЕ УДАЛОСЬ ОТПРАВИТЬ ФОРМУ",
+      "body": "Что-то пошло не так. Попробуйте отправить заявку позже.",
+      "retry": "Повторить"
+    }
+  }
+}

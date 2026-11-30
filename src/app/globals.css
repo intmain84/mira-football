@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-bebas-neue);
+
+  /* Figma color styles */
+  --color-black: #18181b;
+  --color-white: #ffffff;
+  --color-dark-blue: #1e2b4d;
+  --color-gray-background: #f6f6f6;
+  --color-stroke: #c1c1c1;
+  --color-green: #b3e26d;
+  --color-green-light: #caea99;
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+/* Figma text styles */
+@layer components {
+  .h1 {
+    font: 700 5.625rem/1 var(--font-display); /* 90px */
+    text-transform: uppercase;
+  }
+
+  .h2 {
+    font: 700 3.75rem/1 var(--font-display); /* 60px */
+    text-transform: uppercase;
+  }
+
+  .h3 {
+    font: 700 3.375rem/1 var(--font-display); /* 54px */
+    text-transform: uppercase;
+  }
+
+  .h4 {
+    font: 700 3rem/1 var(--font-display); /* 48px */
+    text-transform: uppercase;
+  }
+
+  .h5 {
+    font: 700 2.5rem/1 var(--font-display); /* 40px */
+    text-transform: uppercase;
+  }
+
+  .h6 {
+    font: 700 2rem/1.16 var(--font-display); /* 32px */
+    text-transform: uppercase;
+  }
+
+  .h7 {
+    font: 700 1.5rem/1 var(--font-display); /* 24px */
+    text-transform: uppercase;
+  }
+
+  .s1 {
+    font: 400 1.125rem/1 var(--font-sans); /* 18px */
+  }
+
+  .s2 {
+    font: 400 1rem/1 var(--font-sans); /* 16px */
+  }
+
+  .s3 {
+    font: 500 0.875rem/1.4 var(--font-sans); /* 14px */
+  }
+
+  .s3-caps {
+    font: 500 0.875rem/1 var(--font-sans); /* 14px */
+    text-transform: uppercase;
+  }
+
+  .s4 {
+    font: 400 0.75rem/1 var(--font-sans); /* 12px */
+  }
+
+  .s4-caps {
+    font: 500 0.75rem/1 var(--font-sans); /* 12px */
+    text-transform: uppercase;
+  }
+}
